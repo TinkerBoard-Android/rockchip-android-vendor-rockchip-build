@@ -2,6 +2,7 @@ external/camera_engine_rkaiq/tests/rkisp_demo/Android.mk
 external/camera_engine_rkaiq/hal_interface2.0/interface/Android.mk
 external/camera_engine_rkaiq/hal_interface2.0/rkaiq_3A_server/Android.mk
 external/camera_engine_rkaiq/hal_interface2.0/Android.mk
+external/io/Android.mk
 external/ntfs-3g/src/Android.mk
 external/ntfs-3g/libfuse-lite/Android.mk
 external/ntfs-3g/ntfsprogs/Android.mk
